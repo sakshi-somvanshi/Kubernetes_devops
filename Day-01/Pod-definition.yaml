@@ -1,0 +1,17 @@
+# API version for the Pod object
+apiVersion: v1
+# The kind of object we are creating
+kind: Pod
+# Data that helps uniquely identify the object
+metadata:
+  name: my-nginx-pod
+  labels:
+    env: test
+    type: frontend
+# The specification of the Pod's desired state
+spec:
+  containers:
+  - name: nginx-container
+    image: nginx
+    ports:
+    - containerPort: 80
