@@ -1,2 +1,0 @@
-# Kubernets-Deveops
-kubernets concepts
