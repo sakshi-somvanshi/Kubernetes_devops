@@ -1,4 +1,4 @@
-# Day 07: Understanding YAML and Pods in Kubernetes
+# Day 01: Understanding YAML and Pods in Kubernetes
 
 Hands-on notes and practice for **Pods** and **YAML**, the language used to define Kubernetes objects.
 
@@ -318,7 +318,7 @@ kubectl get nodes -o wide
 ## 10. Repository structure
 
 ```
-day-07-pods-yaml/
+day-01-pods-yaml/
 ├── README.md
 ├── pod-definition.yaml   # Example manifest with labels
 └── custom-pod.yaml       # My hands-on practice manifest
