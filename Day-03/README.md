@@ -4,7 +4,7 @@
 
 **Name:** Sakshi Somvanshi
 
-Welcome to Day 3! Today we will learn about one of the most important concepts in Kubernetes: **Services**. We will see how Services provide a stable networking layer for applications and learn the different types: `ClusterIP`, `NodePort`, `LoadBalancer`, and `ExternalName`.
+Welcome to Day 3! Today I explored one of the most important concepts in Kubernetes: **Services**. I saw how Services provide a stable networking layer for applications and learned the different types: `ClusterIP`, `NodePort`, `LoadBalancer`, and `ExternalName`.
 
 -----
 
